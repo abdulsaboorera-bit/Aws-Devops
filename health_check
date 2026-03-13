@@ -1,0 +1,10 @@
+#!/bin/bash
+
+echo "=== HEALTH REPORT ==="
+date=$(date)
+echo "Current Date : $date"
+
+echo "CPU Load : $(uptime -p)"
+echo "Memory Usage : $(free -m)"
+echo "Disk Usage : $(df -h /)"
+systemctl is-active ssh
